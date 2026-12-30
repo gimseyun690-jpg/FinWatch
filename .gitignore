@@ -39,3 +39,9 @@ backend/logs/
 # Temporary files
 tmp/
 *.log
+
+# Local deployment log exports
+/deploy_logs*.txt
+/rerun_logs*.txt
+/utf8_deploy_logs*.txt
+/utf8_rerun_logs*.txt
